@@ -103,6 +103,23 @@
 
 ---
 
+## 🗂️ 我的项目 · Projects
+
+### 🌐 个人主页
+- [chaosjacker.github.io](https://github.com/chaosjacker/chaosjacker.github.io) — GitHub Pages 个人主页，自动拉取 GitHub API 展示仓库、语言统计与最近动态，带摸鱼计时模块
+
+### 🎮 游戏
+- [cosmic-star-runner](https://github.com/chaosjacker/cosmic-star-runner) — Godot 4 制作的 2D 无尽跑酷小游戏，躲陨石、收集星星碎片
+
+### 🎨 主题与图标
+- [choukuugai-kaguyahime-icon-pack](https://github.com/chaosjacker/choukuugai-kaguyahime-icon-pack) — 《超时空辉夜姬》安卓主题图标包，含壁纸与息屏动画
+
+### 📖 作品与推荐
+- [yuri-recommendation](https://github.com/chaosjacker/yuri-recommendation) — 百合作品推荐表，繁简双语切换，按漫画／动漫／广播剧／小说／游戏分类
+- [Love-Unseen-Beneath-the-Clear-Night-Sky-2026](https://github.com/chaosjacker/Love-Unseen-Beneath-the-Clear-Night-Sky-2026) — 《与奔驰于透明之夜的你谈一场看不见的恋爱》有声小说页面
+
+---
+
 ## 📡 Connect With Me
 
 <div align="center">
